@@ -1,0 +1,58 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing
+coverage/
+.coverage
+
+# Next.js
+/.next/
+/out/
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+*.pem
+*.log
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Docker
+docker-context/
+
+# Models (Large files)
+backend/models/
+*.safetensors
+*.bin
+*.pt
+
+# System and User Config (Preventing home dir leakage)
+.bash*
+.profile
+.ssh/
+
+.npm/
+.cache/
+.config/
+.local/
+.sudo_as_admin_successful
+.antigravity-server/
+.streamlit/
+nltk_data/
+
